@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-02T00:52:30.337728+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "Database size is a vanity metric \u2014 the real outbound problem is sourcing discipline and record hygiene before a single email is sent.",
+      "variants": {
+        "linkedin": {
+          "content": "A bloated email list that bounces is not an asset. It's a liability that quietly wrecks your sender reputation and skews every metric you use to make decisions.\n\nThe Expandi Blog has a solid walkthrough on building an email marketing database from scratch, and the part worth sitting with is the sequencing: qualify interest first, standardize your fields, deduplicate across LinkedIn and email before you ever load a contact into a sequence. Most teams do this in reverse \u2014 they source at scale, then try to clean up the mess downstream.\n\nIf you're running outbound, the database is not the starting gun. It's the foundation. A smaller, well-sourced list with consistent field data will almost always outperform a large one assembled in a hurry. Reply rate and bounce rate are symptoms. The diagnosis usually lives in how the list was built.\n\nWorth a read if you're revisiting your contact sourcing process: https://expandi.io/blog/email-marketing-database/\n\nIf you're working through how to tighten up your outbound contact sourcing or list strategy, feel free to reach out at https://salesmake.agency/contact.\n\n#outbound #emailmarketing #GTM"
+        },
+        "twitter": {
+          "content": "A big email list with high bounce rates has a sourcing problem, not a copy problem.\n\nExpandi Blog lays out why the fix happens before the first send \u2014 qualify first, standardize fields, deduplicate across channels.\n\nSolid read. salesmake.agency if you need help thinking through outbound list strategy. #outbound #GTM"
+        },
+        "bluesky": {
+          "content": "High bounces and low replies usually trace back to how the list was built, not how the email was written. Expandi Blog makes a solid case for fixing sourcing discipline before anything else. Worth a read.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Your bounce rate is trying to tell you something \u2014 and it's usually not about your subject line. \ud83e\uddf1\n\nExpandi Blog just published a step-by-step on building an email marketing database, and the core point lands hard for outbound teams:\n\n\u2192 Qualify interest before you source at scale\n\u2192 Standardize every field before records hit your CRM\n\u2192 Deduplicate across LinkedIn and email before sequencing begins\n\nMost teams treat list-building as a speed exercise. The ones with clean data treat it as a process.\n\nLink in bio \u2014 salesmake.agency \u2014 if you're thinking through your outbound contact strategy and want a conversation.\n\n#outbound #emailmarketing #salesops #GTM #coldoutreach #listbuilding #B2Bsales #outboundsales #salessystem"
+        },
+        "pinterest": {
+          "content": "Build an outbound email database the right way \u2014 qualify interested contacts first, standardize your data fields, and deduplicate records across LinkedIn and email before a single sequence goes live. Expandi Blog walks through each step in a practical guide worth bookmarking for any sales or GTM team revisiting their list-building process. Happy to help if you're rethinking your outbound contact sourcing approach \u2014 visit the link to get in touch with SalesMake.",
+          "title": "Email Database Sourcing: Fix This Before You Write a Single Outbound Email",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "How to Build an Email Marketing Database (Step by Step)",
+        "url": "https://expandi.io/blog/email-marketing-database/",
+        "published": "2026-12-01T20:39:10+00:00",
+        "summary": "For outbound sales, a big email marketing database with a low reply rate and a fresh bounce spike has a sourcing problem. The fix starts before the copy: pick people who already showed interest, give every record the same fields, and keep one record per person across LinkedIn and email. Our own campaign data backs [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 3.3
+      }
+    },
+    {
+      "usable": true,
+      "angle": "Agency cold email tooling is a hidden margin problem \u2014 the real cost isn't the software, it's the workspace-per-client pricing model that quietly erodes profitability as you scale.",
+      "variants": {
+        "linkedin": {
+          "content": "Most agencies don't have a cold email strategy problem. They have a cold email billing problem.\n\nThe Expandi Blog just published a comparison of nine cold email tools built for agencies, and the uncomfortable detail buried in it is worth flagging: a tool that works fine for three clients can quietly eat into your margins by client ten. Per-workspace pricing sounds reasonable until it compounds. And cutting costs with a cheaper setup introduces a different kind of risk \u2014 deliverability issues and inconsistent sending behavior that your clients never see coming but definitely feel.\n\nWhen you're evaluating outbound infrastructure for an agency, the question isn't just \"what's the monthly cost?\" It's: how does this pricing model behave at 5x the clients I have today? And what breaks first when we scale?\n\nWorth a read if you manage outbound for multiple clients: https://expandi.io/blog/best-cold-email-software-for-agencies/\n\nIf you're working through how to structure your agency's outbound setup, feel free to reach out at https://salesmake.agency/contact.\n\n#ColdEmail #AgencySales #Outbound"
+        },
+        "twitter": {
+          "content": "Agency cold email tooling: the per-workspace pricing model that's fine at 3 clients gets painful at 10.\n\nExpandi Blog broke down 9 tools worth knowing about.\n\nIf you're sorting out your outbound stack, salesmake.agency\n\n#ColdEmail #Outbound"
+        },
+        "bluesky": {
+          "content": "Per-workspace pricing on cold email tools sounds fine \u2014 until you're at client number ten. Expandi Blog compared 9 options worth looking at before you scale. Happy to talk through outbound setup if it's useful.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Your cold email tool probably works fine right now. The question is what happens at 10 clients.\n\n\u2192 Per-workspace pricing compounds fast\n\u2192 Cheaper setups trade cost for deliverability risk\n\u2192 The billing model matters as much as the features\n\nExpandi Blog compared 9 agency cold email tools \u2014 link worth bookmarking if you manage outbound at scale.\n\nIf you need help thinking through your outreach setup, find us at salesmake.agency \u2014 link in bio.\n\n#ColdEmail #AgencyGrowth #Outbound #SalesDevelopment #EmailOutreach #B2BSales #OutboundSales #GTM #AgencyLife"
+        },
+        "pinterest": {
+          "content": "Compare 9 cold email tools built for agencies \u2014 and understand the hidden margin risk in per-workspace pricing before you scale. Expandi Blog breaks down the tradeoffs between cost, deliverability, and flexibility. If you're rethinking your agency's outbound infrastructure, reach out to SalesMake for a conversation.",
+          "title": "Agency Cold Email Tools: What the Pricing Model Costs You at Scale",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Best Cold Email Software for Agencies: 9 Tools Compared",
+        "url": "https://expandi.io/blog/best-cold-email-software-for-agencies/",
+        "published": "2026-12-01T19:52:35+00:00",
+        "summary": "A tool that worked for three clients can get expensive by the time you sign your 10th because, whenever a client wants their own workspace, you might be stuck with needing yet another subscription. Or, say you save some money with a cheaper setup which then can cost you in a different way. A prospect [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 2.2
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
