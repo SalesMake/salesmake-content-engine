@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-03T06:00:31.126418+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "Clay Workflows going GA quietly closes the gap between data enrichment and action \u2014 but only if your underlying outreach logic is solid enough to automate.",
+      "variants": {
+        "linkedin": {
+          "content": "Clay Workflows is now generally available \u2014 and the detail worth pausing on is what it actually automates in sequence: find records, enrich them through waterfalls, push to CRM. That's not just a time-saver. It's a full data-to-action loop without manual handoffs.\n\nFor outbound teams, this matters less as a tool story and more as a process question. Automation at this level amplifies whatever logic you already have. If your ICP criteria, enrichment sources, and CRM hygiene are sharp, this accelerates everything. If they're not, you get cleaner-looking chaos, faster.\n\nThe announcement is worth reading if you're evaluating how Clay fits into a broader GTM stack. But the more interesting question for most teams right now: is your outreach process ready to run on autopilot?\n\nVia the Clay Blog: https://www.clay.com/blog/workflows-generally-available\n\nIf you're working through how to structure outbound so it's actually worth automating, feel free to reach out at https://salesmake.agency/contact.\n\n#OutboundSales #GTM #SalesOps"
+        },
+        "twitter": {
+          "content": "Clay Workflows just went GA \u2014 find records, enrich, push to CRM, automated end to end.\n\nThe catch: automation scales your process, good or bad. Worth getting the logic right first.\n\n(Via Clay Blog) #GTM #Outbound\n\nIf you need help thinking through outbound structure \u2014 salesmake.agency"
+        },
+        "bluesky": {
+          "content": "Clay Workflows is now GA. Find, enrich, sync to CRM \u2014 all automated.\n\nUseful if your outbound logic is already solid. Less so if you're still figuring out who to target and why.\n\nVia Clay Blog. #GTM",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Clay Workflows just went generally available \u2014 and it's the kind of release that quietly raises the bar for outbound teams.\n\nHere's what it does in one loop:\n\u2192 Finds its own records via search\n\u2192 Enriches them through waterfalls\n\u2192 Sends results straight to your CRM\n\nNo manual handoffs. But here's the honest take: automating a weak process just produces weak results, faster. The teams that will get the most from this already know exactly who they're targeting and why.\n\nFull announcement from Clay Blog \u2014 link in bio (salesmake.agency).\n\nHappy to help if you're trying to get your outbound process in shape before scaling it \u2014 link in bio.\n\n#OutboundSales #SalesAutomation #GTM #ColdOutreach #ClayHQ #SalesOps #B2BSales #LeadGeneration #SalesTools"
+        },
+        "pinterest": {
+          "content": "Explore how Clay Workflows \u2014 now generally available \u2014 automates the full loop from record discovery to CRM enrichment for outbound sales teams. The Clay Blog announcement outlines how workflows can find records, run waterfall enrichments, and sync results without manual steps. Worth reading for anyone building or refining a GTM data stack. Solid process first, then automate. Get in touch at SalesMake if you're sorting out your cold outreach approach.",
+          "title": "Clay Workflows Is GA: What It Means for Outbound Teams",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Clay Workflows is now generally available - The GTM with Clay Blog",
+        "url": "https://www.clay.com/blog/workflows-generally-available",
+        "published": "2026-12-02T16:34:03+00:00",
+        "summary": "Clay Workflows is now generally available. A workflow can now find its own records with search, enrich them with waterfalls, and send the results to your CRM.",
+        "source": "Clay Blog",
+        "category": "gtm_engineering",
+        "score": 3.6
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
