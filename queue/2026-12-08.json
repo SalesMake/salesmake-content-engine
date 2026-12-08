@@ -1,0 +1,47 @@
+{
+  "date": "2026-12-08T17:30:52.072183+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "Tool reviews like this reveal a pattern: solo-rep simplicity rarely scales to team-level outbound without meaningful trade-offs in signal-sharing and sequence logic.",
+      "variants": {
+        "linkedin": {
+          "content": "Most LinkedIn automation tool reviews answer 'does it work?' \u2014 fewer answer 'does it still work when your team grows?'\n\nExpandi's breakdown of Dripify is worth a read if you're evaluating LinkedIn + email drip tools for a small team. The honest verdict: clean and fast to get one rep live, but shared visibility and deeper branching become friction points as headcount grows.\n\nThat's a pattern worth internalizing before you buy. The right tool for a solo SDR and the right tool for a coordinated outbound team are often different things \u2014 and retrofitting is expensive.\n\nFull review: https://expandi.io/blog/dripify-review/\n\nIf you're working through outbound tool decisions or trying to figure out what your stack should look like, feel free to reach out at https://salesmake.agency/contact"
+        },
+        "twitter": {
+          "content": "Solo rep vs. team outbound: same tool rarely fits both.\n\nExpandi Blog reviewed Dripify \u2014 simple for one SDR, starts to pinch at team scale (shared signals, branching).\n\nWorth reading before you commit a seat.\n\nNeed a hand thinking through cold outreach? salesmake.agency #outbound #SDR"
+        },
+        "bluesky": {
+          "content": "Expandi Blog reviewed Dripify: fast for a solo rep, limiting once a team needs shared signals and deeper branching. Good reminder that \"easy to start\" and \"built to scale\" aren't the same promise. Full review worth a look before you buy.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Picking a LinkedIn automation tool? Read the small print on scale. \ud83d\udd0d\n\nExpandi Blog just dropped a detailed Dripify review \u2014 their take:\n\u2192 Great for a single rep getting drips live fast\n\u2192 Shared team signals? Limited\n\u2192 Complex branching? Starts to pinch\n\u2192 Worth auditing before you commit to seats\n\nThe gap between 'works for one SDR' and 'works for a team' shows up in tools before it shows up in results.\n\nFull review linked \u2014 Expandi Blog (link in bio via salesmake.agency)\n\nHappy to help if you're sorting out your outbound stack \u2014 link in bio.\n\n#outboundsales #linkedinautomation #sdrtips #salestools #b2bsales #coldoutreach #salesstack #gtm #salesdevelopment #outbound"
+        },
+        "pinterest": {
+          "content": "Evaluate LinkedIn outbound tools before you buy: Expandi Blog reviewed Dripify and found it works well for solo reps running drip sequences, but team-level use reveals limits around shared signals and sequence branching. Useful read for founders, SDRs, and small sales teams comparing automation tools. Source: Expandi Blog \u2014 expandi.io/blog/dripify-review/. Reach out about cold outreach planning at the link.",
+          "title": "Dripify for Teams: What the Reviews Don't Always Tell You",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Dripify Review 2026: Features, Pricing, Pros and Cons",
+        "url": "https://expandi.io/blog/dripify-review/",
+        "published": "2026-12-08T17:04:35+00:00",
+        "summary": "I reviewed Dripify for founders, SDRs, and small sales teams about to pay for it, and for current users who feel their campaigns have stalled. My verdict: Dripify is one of the simplest ways for one rep to run LinkedIn and email drips. It starts to pinch once a team needs shared signals, deeper branching, [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 3.3
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
