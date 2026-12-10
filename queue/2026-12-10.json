@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-10T21:46:07.041892+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "Tool selection for outbound should follow channel dependency \u2014 not feature lists \u2014 and Lemlist is a clear example of why that order matters.",
+      "variants": {
+        "linkedin": {
+          "content": "Most tool comparisons start with features. The more useful question is: where does your pipeline actually live?\n\nExpandi's review of Lemlist makes this distinction cleanly. It's a solid choice if email does the heavy lifting. It gets shakier when LinkedIn is the primary channel \u2014 the multichannel workflow depends on a Chrome extension running locally, which introduces friction most sales teams quietly absorb rather than admit.\n\nThat gap matters more than pricing tiers. If your sequences are email-led with LinkedIn as a light touch, Lemlist is a reasonable fit. If LinkedIn outreach is driving real pipeline \u2014 connection requests, DMs, profile views as signals \u2014 a tool built around that channel from the ground up will serve you better than a multichannel add-on.\n\nBefore you lock in a stack, map the channel first. The tooling should follow that decision, not shape it.\n\nFull review via Expandi Blog: https://expandi.io/blog/lemlist-review/\n\nIf you're working through outbound tool decisions or sequence design, feel free to reach out at https://salesmake.agency/contact."
+        },
+        "twitter": {
+          "content": "Pick your outbound tool based on your primary channel \u2014 not the feature list.\n\nLemlist = strong for email-first. Weaker when LinkedIn carries the pipeline.\n\n(Good breakdown via Expandi Blog)\n\n#outbound #salestoolstack \u2014 salesmake.agency"
+        },
+        "bluesky": {
+          "content": "Tool fit follows channel dependency. Lemlist works well for email-led outbound; less so when LinkedIn is doing the real work. Worth knowing before you commit a stack. Good breakdown via Expandi Blog: https://expandi.io/blog/lemlist-review/",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Your outbound tool should follow your primary channel \u2014 not the other way around. \ud83c\udfaf\n\nExpandi Blog just published a thorough Lemlist review and the core takeaway is practical:\n\n\u2192 Email-first outbound? Lemlist is a strong fit.\n\u2192 LinkedIn driving most of your pipeline? The multichannel layer gets clunky fast.\n\u2192 Chrome extension dependency = friction your team will quietly absorb.\n\u2192 Map the channel first. Then pick the tool.\n\nThe feature list matters less than where your deals actually start.\n\nFull review linked \u2014 salesmake.agency (link in bio)\n\nHappy to help if you're sorting through cold outreach tooling or sequence strategy \u2014 link in bio.\n\n#outboundsales #salestools #lemlist #linkedinoutreach #coldemail #b2bsales #revops #salesops #gtm #salesdevelopment"
+        },
+        "pinterest": {
+          "content": "Choose outbound sales tools by channel dependency, not feature lists. The Expandi Blog's Lemlist review breaks down exactly when the tool fits \u2014 email-first outbound \u2014 and when it doesn't, particularly for teams running LinkedIn-heavy sequences. Map your primary channel before committing to a stack. Read the full breakdown at https://expandi.io/blog/lemlist-review/ and reach out about outbound strategy via the link.",
+          "title": "Lemlist vs LinkedIn-First Outbound: Know Before You Buy",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Lemlist Review 2027: Features, Real Pricing, and 5 Things It Can\u2019t Do",
+        "url": "https://expandi.io/blog/lemlist-review/",
+        "published": "2026-12-10T20:35:23+00:00",
+        "summary": "My Lemlist review in one line: it&#8217;s a strong pick for sales leaders, RevOps, and founders running email-first outbound, and a weaker one when LinkedIn carries your pipeline. Every paid plan includes a lead database and email warm-up, and the Multichannel plan adds LinkedIn steps to the same sequence. Those steps need Lemlist&#8217;s Chrome extension [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 6.6
+      }
+    },
+    {
+      "usable": true,
+      "angle": "Tool comparisons like this one are useful, but the real question for lean outbound teams isn't which platform wins \u2014 it's whether your cost-per-meeting math actually closes before you scale sending volume.",
+      "variants": {
+        "linkedin": {
+          "content": "Most 'which tool is better' comparisons focus on features. The more useful frame for a lean team is: what does a booked meeting actually cost you, all-in?\n\nThe Instantly Blog put together a detailed breakdown comparing Instantly and 11x.ai across pricing, deliverability control, and AI reply handling. It's a practical read if you're evaluating cold outreach infrastructure right now \u2014 especially the section on flat-fee vs. enterprise 'digital worker' pricing and what that means for pipeline-per-dollar at different send volumes.\n\nOne thing the comparison surfaces implicitly: deliverability control isn't just a technical nice-to-have. For small teams sending from multiple accounts, it determines whether your outbound actually reaches inboxes \u2014 and that matters more than any AI feature layered on top.\n\nWorth a read before you sign anything: https://instantly.ai/blog/instantly-vs-11x-ai/\n\nIf you're working through outbound tool decisions and want a second opinion on the setup, feel free to reach out at https://salesmake.agency/contact.\n\n#outbound #coldoutreach #GTM"
+        },
+        "twitter": {
+          "content": "Tool comparisons are only useful if you're asking the right question first.\n\nNot 'which platform has better AI' \u2014 but 'what's my actual cost per booked meeting at my send volume?'\n\nInstantly Blog ran the Instantly vs 11x.ai numbers. Worth reading.\n\nFor cold outreach questions: salesmake.agency #outbound #GTM"
+        },
+        "bluesky": {
+          "content": "Before picking a cold outreach tool, run the cost-per-meeting math at your actual send volume. Flat-fee vs. enterprise 'digital worker' pricing hits very differently depending on team size. Instantly Blog breaks it down: https://instantly.ai/blog/instantly-vs-11x-ai/",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Picking a cold outreach tool? Run the math before you commit. \ud83d\udca1\n\n\u2192 Feature lists don't tell you cost-per-meeting\n\u2192 Deliverability control matters more than AI bells and whistles\n\u2192 Flat-fee vs. enterprise pricing hits differently at lean team scale\n\nThe Instantly Blog compared Instantly vs 11x.ai across pricing, deliverability, and fit \u2014 worth a look if you're evaluating right now. Link in bio (salesmake.agency).\n\nIf you're figuring out your outbound setup, happy to help \u2014 link in bio.\n\n#coldoutreach #outbound #salestools #GTM #B2Bsales #emailoutreach #salesops #outboundsales #startupgrowth #revops"
+        },
+        "pinterest": {
+          "content": "Compare cold outreach tools the right way: start with cost-per-meeting at your actual send volume, not feature checklists. The Instantly Blog breaks down Instantly vs 11x.ai across flat-fee pricing, deliverability control, AI reply handling, and warmup \u2014 practical detail for lean outbound teams deciding on infrastructure. Read the comparison at https://instantly.ai/blog/instantly-vs-11x-ai/ and get in touch about outbound strategy at salesmake.agency/contact.",
+          "title": "Instantly vs 11x.ai: What Lean Outbound Teams Should Compare First",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Instantly vs 11x.ai: pricing, deliverability, and founder-fit compared",
+        "url": "https://instantly.ai/blog/instantly-vs-11x-ai/",
+        "published": "2026-12-10T09:04:02+00:00",
+        "summary": "Instantly vs 11x.ai for startups: $47/mo flat-fee unlimited accounts and deliverability control versus enterprise digital worker pricing. Compare cost per booked meeting, pipeline per dollar, deliverability control, AI reply triage, and warmup needs to choose an outreach setup for a lean team.",
+        "source": "Instantly Blog",
+        "category": "cold_email",
+        "score": 3.0
+      }
+    },
+    {
+      "usable": true,
+      "angle": "The SDR-vs-AI cost comparison is real, but the hidden question is what you lose in the handoff between automation and human judgment \u2014 and that's where most teams miscalculate.",
+      "variants": {
+        "linkedin": {
+          "content": "The SDR-vs-AI cost argument is becoming unavoidable. Per the Instantly Blog's recent breakdown, the numbers look stark on paper \u2014 roughly $94/month for an AI agent versus six-figure all-in SDR costs. Hard to ignore.\n\nBut the comparison that actually matters isn't cost per seat. It's cost per qualified conversation that moves a deal forward. AI agents can handle volume and consistency at a level no individual rep can match. What they can't yet replicate is the judgment call mid-thread \u2014 when to push, when to slow down, when the prospect's tone signals something worth escalating.\n\nMost teams rushing to swap headcount for automation skip that audit entirely. The smarter move: map your outbound motion first, identify exactly where human judgment is load-bearing, and automate everything else aggressively. The blend isn't a compromise \u2014 it's the actual playbook.\n\nWorth reading the Instantly Blog piece for the benchmark data: https://instantly.ai/blog/hiring-freeze-ai-sales-agent/\n\nIf you're rethinking your outbound setup and want a second opinion on where to draw that line, feel free to reach out at https://salesmake.agency/contact."
+        },
+        "twitter": {
+          "content": "AI vs SDR cost breakdown is everywhere right now. The real question nobody asks: where in your outbound motion does human judgment actually change the outcome?\n\nMap that first. Automate the rest.\n\n(Via Instantly Blog) #outbound #salesdevelopment\n\nThinking it through? salesmake.agency"
+        },
+        "bluesky": {
+          "content": "AI vs SDR cost math is easy. The harder audit: pinpoint exactly where human judgment changes the outcome in your outbound motion \u2014 then automate everything else. Via Instantly Blog.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "The AI vs SDR debate is heating up \u2014 but the cost comparison misses the real question. \ud83c\udfaf\n\n\u2192 AI handles volume and consistency well\n\u2192 Human judgment still matters mid-conversation\n\u2192 Most teams skip the audit of *where* that judgment is load-bearing\n\u2192 Map your outbound motion first, automate what's safe, keep humans where it counts\n\nInteresting benchmark data on this from the Instantly Blog (link in bio to find it + connect with us).\n\nWorking through your outbound setup? Happy to help \u2014 link in bio \u2192 salesmake.agency\n\n#outboundsales #sdr #salesautomation #gtm #coldoutreach #b2bsales #salesstrategy #aiforsales #salesdevelopment #revops"
+        },
+        "pinterest": {
+          "content": "Rethink your outbound stack before swapping SDRs for AI agents. The cost comparison is easy \u2014 per Instantly Blog, the gap is significant \u2014 but the smarter audit is mapping where human judgment actually moves deals forward in your process, then automating everything else. Build the blend intentionally, not reactively. Source: Instantly Blog (instantly.ai/blog/hiring-freeze-ai-sales-agent). If you're working on your cold outreach approach, get in touch at salesmake.agency/contact.",
+          "title": "AI Agent vs SDR: The Outbound Audit You Should Run First",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Hiring freeze playbook: replacing your next SDR hire with an AI agent",
+        "url": "https://instantly.ai/blog/hiring-freeze-ai-sales-agent/",
+        "published": "2026-12-10T09:18:36+00:00",
+        "summary": "Hiring freeze AI sales agent playbook: compare costs, reply rate benchmarks, and ROI to decide whether to hire an SDR or use AI. See $94 per month vs. a $116,500 to $154,800 SDR, what a 3.43% reply rate yields, and when to hire a closer. Try Instantly free for 14 days.",
+        "source": "Instantly Blog",
+        "category": "cold_email",
+        "score": 2.0
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
