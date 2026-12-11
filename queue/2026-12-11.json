@@ -1,0 +1,115 @@
+{
+  "date": "2026-12-11T22:44:13.419548+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "The SDR-vs-AI decision is really a deal complexity question, not a cost or volume question \u2014 and most teams ask it in the wrong order.",
+      "variants": {
+        "linkedin": {
+          "content": "Most teams ask 'can we automate this?' before they ask 'what does this deal actually require?'\n\nThe Instantly Blog put out a useful piece on when to hire a human SDR instead of leaning on an AI sales agent \u2014 flagging signals like ACV above $25K, complex multi-stakeholder funnels, and messy lead data as cases where automation starts to work against you.\n\nThe framing we'd add: the question isn't really human vs. AI. It's about where in your funnel the cost of a bad interaction is highest. AI agents are good at throughput. Humans are good at recovery \u2014 from an objection, a confused prospect, a deal that's gone sideways. If your average deal needs recovery more than it needs volume, that's your answer.\n\nA hybrid model can work, but only if you're honest about which part of the process is actually breaking down. Bolting an SDR onto a broken AI sequence doesn't fix the sequence.\n\nWorth a read if you're making this call right now: https://instantly.ai/blog/when-to-hire-sdr-instead-of-ai-agent/\n\nIf you're thinking through how to structure your outbound motion, feel free to reach out at https://salesmake.agency/contact\n\n#OutboundSales #SDR #SalesStrategy"
+        },
+        "twitter": {
+          "content": "AI agents win on volume. SDRs win on recovery.\n\nIf your deal needs someone to handle objections, navigate a messy org, or rescue a stalled convo \u2014 that's not an automation problem.\n\nGood read on this from Instantly Blog.\n\nIf you're figuring out your outbound setup: salesmake.agency\n\n#OutboundSales #SDR"
+        },
+        "bluesky": {
+          "content": "The SDR vs. AI agent debate is really a deal-complexity question. High ACV, messy data, multi-stakeholder funnels \u2014 these aren't automation problems. Good breakdown of when humans still win, via Instantly Blog.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "AI or SDR? It depends on what your deal actually requires \u2014 not what your budget prefers.\n\n\u2192 High ACV deals need human judgment at the top of the funnel\n\u2192 Messy lead data breaks automation before it starts\n\u2192 Complex, multi-stakeholder funnels need recovery, not just volume\n\u2192 A hybrid model only works if you're honest about where the process is failing\n\nInstantly Blog published a solid breakdown on this \u2014 worth reading if you're making this call right now.\n\nIf you're working through your outbound structure, link in bio \u2192 salesmake.agency\n\n#OutboundSales #SDR #SalesOps #B2BSales #ColdOutreach #SalesStrategy #GTM #SalesDevelopment #OutboundProspecting"
+        },
+        "pinterest": {
+          "content": "Decide between hiring an SDR and using an AI sales agent by asking one question first: where does a bad interaction cost you the most? High ACV deals, complex funnels, and messy data are signals that human judgment outperforms automation. Instantly Blog lays out four clear indicators to guide this call. Read the full breakdown at https://instantly.ai/blog/when-to-hire-sdr-instead-of-ai-agent/ \u2014 and if you need help thinking through your outbound approach, get in touch via the link.",
+          "title": "SDR vs. AI Sales Agent: How to Know Which Your Outbound Motion Actually Needs",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "When you should hire an SDR instead of using an AI sales agent",
+        "url": "https://instantly.ai/blog/when-to-hire-sdr-instead-of-ai-agent/",
+        "published": "2026-12-11T06:48:42+00:00",
+        "summary": "When to hire SDR vs AI and learn when an AI agent is not enough for complex, high-value deals, messy lead data, and limited capacity. Learn the four signals, including ACV above 25K, complex funnels, and messy data, that make a human SDR the better call, plus when a hybrid model wins.",
+        "source": "Instantly Blog",
+        "category": "cold_email",
+        "score": 3.0
+      }
+    },
+    {
+      "usable": true,
+      "angle": "Free CRMs are a reasonable starting point for small outbound teams, but the real question is whether the tool can receive data from your outreach stack \u2014 not just store contacts.",
+      "variants": {
+        "linkedin": {
+          "content": "Most debates about free CRMs focus on contact limits and user seats. The more useful question for an outbound team is simpler: can your sequencer or dialer push replies and activity back into it automatically?\n\nExpandi Blog just ran a comparison of 11 free CRM plans on exactly those dimensions \u2014 users, contacts, and API access. HubSpot comes out on top largely because native integrations and an open API mean outreach tools can write data into the free tier without custom dev work. Twenty and Zoho trail closely for different reasons (self-hosted flexibility vs. zero infrastructure overhead).\n\nThe takeaway worth holding onto: free tier or not, a CRM that sits in a silo from your outreach motion just becomes another inbox to maintain manually. API access isn't a power-user feature \u2014 it's the baseline that determines whether the tool actually fits into a working outbound stack.\n\nFull breakdown worth reading: https://expandi.io/blog/free-crm/\n\nIf you're figuring out how to wire together your outbound tooling, feel free to reach out at https://salesmake.agency/contact.\n\n#outboundsales #GTM #CRM"
+        },
+        "twitter": {
+          "content": "Free CRM debates obsess over seat limits. The real filter: does it accept data from your outreach tools via API?\n\nExpandi Blog compared 11 free plans \u2014 HubSpot wins mostly on integration flexibility.\n\nIf you need help thinking through your outbound stack \u2192 salesmake.agency\n\n#outbound #GTM"
+        },
+        "bluesky": {
+          "content": "Free CRM tiers aren't equal for outbound teams. Per Expandi Blog's comparison of 11 plans, HubSpot leads because its open API lets outreach tools push data in automatically. That's the real filter \u2014 not contact limits.\n\nIf you're working on your outbound setup, happy to help.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Picking a free CRM for outbound? The contact limit isn't the most important number on the page.\n\n\u2192 The question that actually matters: can your sequencer or cold email tool write data back into it?\n\u2192 Per Expandi Blog's breakdown of 11 free CRM plans, HubSpot leads on this \u2014 open API, solid native integrations, no dev work required\n\u2192 Twenty and Zoho follow closely for different team setups\n\u2192 A CRM that can't receive data from your outreach stack is just a manual spreadsheet with a nicer UI\n\nFull comparison linked at salesmake.agency (link in bio).\n\nIf you're sorting out your outbound tooling, we're easy to reach \u2014 link in bio.\n\n#outboundsales #coldoutreach #salesops #GTM #CRM #salestools #B2Bsales #smallbusiness #salestips #salesstack"
+        },
+        "pinterest": {
+          "content": "Compare the best free CRM plans for small outbound teams \u2014 Expandi Blog reviewed 11 options on users, contacts, and API access. HubSpot ranks first because outreach tools can push replies into it automatically via native integrations and an open API. Twenty and Zoho follow for teams with different infrastructure needs. When choosing a free CRM for cold outreach, API flexibility matters more than contact limits. Get in touch at SalesMake if you're building out your outbound stack.",
+          "title": "Best Free CRM for Outbound Teams: API Access Is the Real Filter",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "The Best Free CRM in 2027: 11 Free Plans Compared on Users, Contacts, and API Access",
+        "url": "https://expandi.io/blog/free-crm/",
+        "published": "2026-12-11T14:47:54+00:00",
+        "summary": "The best free CRM for a small outbound team is HubSpot, because outreach tools can push replies into its free plan through native integrations and an open API. Twenty scores second for teams that can run their own server, and Zoho CRM matches its score with nothing to host. Every free CRM leaves something out, [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 2.2
+      }
+    },
+    {
+      "usable": true,
+      "angle": "AI drills can accelerate new SDR ramp-up, but the real bottleneck isn't writing speed \u2014 it's teaching reps what 'good' actually looks like before they hit send.",
+      "variants": {
+        "linkedin": {
+          "content": "AI practice drills for cold email are genuinely useful for new reps \u2014 but there's a step most onboarding programs skip.\n\nBefore you hand someone a prompt framework or a scorecard, they need enough exposure to real replied-to emails to have taste. Without that, AI feedback just reinforces whatever the rep already thinks sounds good. Speed goes up; judgment doesn't.\n\nThe Instantly Blog put together a solid 7-day drill structure worth looking at if you're building out SDR training: https://instantly.ai/blog/ai-prompts-for-cold-email-practice/\n\nOne thing we'd add: pair any AI drill with a small bank of your own best-performing emails \u2014 actual sends with actual replies \u2014 so reps are calibrating against something real, not just benchmark abstractions.\n\nWhat does your current cold email ramp look like? #outbound #salesenablement"
+        },
+        "twitter": {
+          "content": "AI drills can speed up cold email writing. What they can't replace: reps reading enough real replied-to emails to develop taste first.\n\nGood structure from Instantly Blog on the drill side. Worth the read.\n\n#outbound #SDR\n\nIf you're reworking rep onboarding, salesmake.agency"
+        },
+        "bluesky": {
+          "content": "AI prompts can accelerate cold email ramp-up. The gap most programs miss: reps need exposure to real winning emails before drills build the right instincts. Instantly Blog has a solid 7-day framework \u2014 worth a look.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "AI cold email drills are a legit ramp-up tool \u2014 with one catch. \u2b07\ufe0f\n\n\u2192 Speed is the easy win\n\u2192 Judgment takes longer to build\n\u2192 Reps need real replied-to examples, not just prompt frameworks, to develop taste\n\nThe Instantly Blog has a 7-day drill program that's worth bookmarking if you manage SDR onboarding. (Link in bio to find us \u2014 source in stories.)\n\nPair any AI drill with your own best-performing sends. That's the calibration layer most training skips.\n\n#outbound #coldemail #salesenablement #SDR #salesdevelopment #b2bsales #salestraining #outboundsales #GTM\n\nHappy to help if you're thinking through how to structure cold email training \u2014 link in bio or find us at salesmake.agency."
+        },
+        "pinterest": {
+          "content": "Train new sales reps to write cold emails faster using AI practice drills \u2014 but don't skip the step that actually builds judgment: exposing reps to real, replied-to emails before the drills begin. Instantly Blog outlines a 7-day prompt framework worth adapting: https://instantly.ai/blog/ai-prompts-for-cold-email-practice/ \u2014 pair it with your own best-performing sends for better calibration. Feel free to reach out about cold outreach training or SDR ramp-up at salesmake.agency/contact.",
+          "title": "AI Cold Email Drills: What Most SDR Training Still Misses",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "AI prompts for cold email practice drills: train new reps to write faster",
+        "url": "https://instantly.ai/blog/ai-prompts-for-cold-email-practice/",
+        "published": "2026-12-11T06:38:52+00:00",
+        "summary": "AI prompts for cold email practice help new SDRs write faster with a 7-day drill program, proven templates, and benchmark-based feedback. Get a 7-part prompt framework, scorecards, and governance checks so reps ship inbox-ready emails in days and reach top-performer reply benchmarks.",
+        "source": "Instantly Blog",
+        "category": "cold_email",
+        "score": 2.0
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
