@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-15T00:08:53.348378+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "Tool reviews are useful, but the real question for outbound teams isn't which platform wins \u2014 it's whether the tool choice is even the bottleneck.",
+      "variants": {
+        "linkedin": {
+          "content": "Every few months a new round of tool comparisons drops, and teams spend real time debating platforms when the actual constraint is upstream.\n\nExpandi's review of Instantly.ai is a solid, honest walkthrough \u2014 strengths, gaps, pricing \u2014 the kind of thing worth reading before you commit to a stack. But here's what those reviews rarely address: the tool is rarely why cold outbound underperforms. Sequence logic, targeting, offer clarity, and the first line of a cold email matter more than whether you're on platform A or B.\n\nPick the tool that fits your workflow. Then spend the rest of your energy on what goes inside it.\n\nFull review via Expandi Blog: https://expandi.io/blog/instantly-ai-review/\n\nIf you're working through outbound strategy and want a second set of eyes, feel free to reach out at https://salesmake.agency/contact.\n\n#outbound #coldemail #salesops"
+        },
+        "twitter": {
+          "content": "Tool reviews are worth reading. But the platform is rarely why outbound fails.\n\nOffer, targeting, first line \u2014 that's the work.\n\n(Expandi just published a thorough Instantly.ai breakdown if you're weighing options)\n\n#outbound #coldemail\n\nIf you need a hand thinking through outreach: salesmake.agency"
+        },
+        "bluesky": {
+          "content": "Expandi published a thorough Instantly.ai review \u2014 honest on both strengths and gaps.\n\nUseful reading. Though the tool is rarely the bottleneck. Offer, targeting, copy clarity \u2014 that's usually where outbound breaks down.\n\nhttps://expandi.io/blog/instantly-ai-review/"
+        },
+        "instagram": {
+          "content": "The tool debate is real \u2014 but it's rarely the real problem. \ud83c\udfaf\n\nExpandi just published a thorough breakdown of Instantly.ai: what it does well, where it falls short, what it costs.\n\nWorth a read if you're evaluating cold email or LinkedIn outreach platforms.\n\nBut once you've picked your stack, remember \u2192\n\u2192 The offer matters more than the tool\n\u2192 Targeting beats send volume\n\u2192 The first line of a cold email does most of the work\n\nPlatform comparisons are a starting point, not a strategy.\n\nFull review linked \u2014 Expandi Blog (link in bio for outbound help at salesmake.agency).\n\n#outbound #coldemail #b2bsales #salestools #linkedinautomation #gtm #outboundsales #coldoutreach #salesdevelopment"
+        },
+        "pinterest": {
+          "content": "Evaluate cold email tools smarter \u2014 Expandi's in-depth Instantly.ai review covers features, pricing, and honest limitations for outbound teams. Before you lock in a platform, consider where outbound actually breaks down: offer clarity, targeting precision, and copy quality matter more than the tool itself. Read the Expandi Blog review, then get in touch with SalesMake if you're looking for guidance on cold outreach strategy.",
+          "title": "Instantly.ai Review: What Outbound Teams Should Really Be Asking",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Instantly.ai Review: What It Does Well, Where It Falls Short & What It Costs in 2027",
+        "url": "https://expandi.io/blog/instantly-ai-review/",
+        "published": "2026-12-14T20:42:51+00:00",
+        "summary": "If your team is running outbound and you\u2019re weighing up different LinkedIn automation tools and cold email outreach tools, Instantly.ai is probably on your shortlist. But let\u2019s be honest, a quick search of either of those terms and there are literally hundreds of different options to choose from. I\u2019ll walk you through a full &#38; [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 5.5
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
