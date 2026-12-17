@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-17T12:12:43.095369+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "Adding AI voice to a cold email sequence is a channel experiment first \u2014 the control group is what makes it honest rather than hype.",
+      "variants": {
+        "linkedin": {
+          "content": "AI voice drops inside a cold email sequence sound flashy. The part that actually matters is the control group.\n\nThe Instantly Blog published a solid walkthrough on structuring an email + AI voice cadence \u2014 day-by-day timing, real-time suppression so you're not doubling up on people who already replied, and a clean split test: email-only vs. email + voice. That last piece is the one most teams skip. Without a control cohort, you have no idea whether the voice touchpoint added lift or just added noise.\n\nIf you're exploring multichannel sequences, the discipline is the same regardless of the channel you layer in: measure it against a baseline, protect deliverability, and don't add steps just because the tool makes it easy. A second channel should earn its place in the data.\n\nWorth a read: https://instantly.ai/blog/add-ai-voice-to-cold-email-sequence/\n\nIf you're working on outbound sequence design and want a sounding board, feel free to reach out at https://salesmake.agency/contact.\n\n#coldoutreach #outboundsales"
+        },
+        "twitter": {
+          "content": "AI voice in cold email sequences is interesting. The control group split test is what makes it rigorous \u2014 not the tech.\n\nGood breakdown on this from Instantly Blog (via salesmake.agency).\n\n#coldoutreach #outbound"
+        },
+        "bluesky": {
+          "content": "AI voice in a cold email cadence is a channel test, not a shortcut. The honest version runs an email-only control alongside it. Good structural breakdown from Instantly Blog: https://instantly.ai/blog/add-ai-voice-to-cold-email-sequence/\n\nHappy to help if you're thinking through multichannel sequence design.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Adding AI voice to cold email? The control group is what makes or breaks the experiment. \ud83c\udfaf\n\n\u2192 Day-by-day cadence structure\n\u2192 Real-time suppression so replied leads don't get double-tapped\n\u2192 Email-only cohort vs. email + voice \u2014 measured properly\n\nWithout a baseline to test against, you don't know if the extra channel helped or just added friction. Worth reading the Instantly Blog breakdown on this (link in bio \u2014 salesmake.agency).\n\nIf you're figuring out your own outbound sequence setup, feel free to reach out \u2014 link in bio.\n\n#coldemail #outboundsales #salessequence #b2boutbound #coldoutreach #gtm #outboundstrategy #salesdevelopment #emailoutreach"
+        },
+        "pinterest": {
+          "content": "Structure an AI voice + cold email sequence the right way \u2014 with a control group. This Instantly Blog guide covers day-by-day cadence timing, real-time suppression to protect reply rate, and how to run an email-only cohort alongside your multichannel test so you can actually measure lift. Worth bookmarking for outbound sequence planning. Via https://instantly.ai/blog/add-ai-voice-to-cold-email-sequence/ \u2014 if you need help thinking through your outbound approach, get in touch at SalesMake.",
+          "title": "How to Test AI Voice in a Cold Email Sequence (With a Proper Control Group)",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "How to add AI voice to a cold email outreach sequence (without killing reply rate)",
+        "url": "https://instantly.ai/blog/add-ai-voice-to-cold-email-sequence/",
+        "published": "2026-12-16T11:42:57+00:00",
+        "summary": "Add AI voice to your cold email sequence with a day-by-day cadence, real-time suppression, and a control test to prove reply rate lift. Run an email-only control against an email plus voice cohort to see if a second channel adds lift without hurting deliverability.",
+        "source": "Instantly Blog",
+        "category": "cold_email",
+        "score": 5.0
+      }
+    },
+    {
+      "usable": true,
+      "angle": "High-volume outreach is an infrastructure problem first \u2014 AI agents and inbox rotation only work if the deliverability fundamentals underneath them are solid.",
+      "variants": {
+        "linkedin": {
+          "content": "Sending 1,000+ emails a week with an AI agent isn't just a volume decision \u2014 it's an infrastructure decision.\n\nThe Instantly Blog published a detailed workflow on building a 15-inbox rotation with warmup pacing, per-domain throttling, and credit budgets to protect sender reputation at scale. Worth reading for anyone architecting a high-volume outbound stack.\n\nBut here's the thing most teams skip: the AI layer on top only performs as well as the plumbing underneath it. Inbox rotation and flat-fee economics look clean on paper; they fall apart fast if domains aren't warmed properly, if sequences are paced too aggressively, or if the reply handling logic isn't set up to convert the replies that do come in.\n\nBefore chasing volume, it's worth asking: is your current setup actually protecting your sender reputation \u2014 or quietly eroding it?\n\nInstantly Blog: https://instantly.ai/blog/ai-sales-agent-high-volume-outreach-workflow/\n\nIf you're thinking through the architecture of a cold outreach program and want a second set of eyes, feel free to reach out at https://salesmake.agency/contact.\n\n#OutboundSales #ColdEmail #GTM"
+        },
+        "twitter": {
+          "content": "AI outreach agents are an infrastructure problem before they're a volume problem.\n\nInbox rotation + warmup pacing only protect you if the fundamentals are right from the start.\n\n(Good breakdown on this from the Instantly Blog \u2014 worth a read)\n\nQuestions? salesmake.agency #ColdEmail #Outbound"
+        },
+        "bluesky": {
+          "content": "High-volume AI outreach works when the plumbing is solid \u2014 inbox rotation, domain warmup, throttling. The Instantly Blog has a practical breakdown worth reading. If you're mapping out a cold outreach setup, happy to think it through with you.",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "1,000+ outbound emails a week sounds impressive \u2014 until deliverability quietly falls apart. \ud83d\udcc9\n\nThe Instantly Blog put out a solid technical breakdown of how to actually architect high-volume AI outreach:\n\u2192 15-inbox rotation plans\n\u2192 Per-domain throttling\n\u2192 Warmup pacing that protects sender reputation\n\u2192 Credit budgets that keep sequences sustainable\n\nThe infrastructure layer matters more than the volume target. Get that wrong and no AI agent saves you.\n\nLink in bio (salesmake.agency) \u2014 if you're working on cold outreach and want to talk it through, we're easy to reach.\n\n#ColdEmail #OutboundSales #SalesOps #GTM #EmailOutreach #B2BSales #SalesAutomation #LeadGeneration #OutboundMarketing"
+        },
+        "pinterest": {
+          "content": "Build a high-volume AI outreach workflow that doesn't burn your sender reputation. The Instantly Blog outlines a 15-inbox rotation ramp plan with warmup pacing, per-domain throttling, and credit budgets \u2014 solid technical reference for anyone scaling cold email past 1,000 sends a week. Infrastructure decisions matter more than volume targets. Read the full breakdown at the Instantly Blog, and if you're planning a cold outreach program, reach out at salesmake.agency/contact.",
+          "title": "AI Sales Agent Workflow: Scaling Cold Email Without Killing Deliverability",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "AI sales agent workflow for high-volume outreach (1,000+ emails/week)",
+        "url": "https://instantly.ai/blog/ai-sales-agent-high-volume-outreach-workflow/",
+        "published": "2026-12-16T11:57:58+00:00",
+        "summary": "AI sales agent workflow for high-volume outreach: scale to 1,000 emails per week with Inbox Rotation, flat fees, and safe deliverability. Build a 15-inbox rotation ramp plan with per-domain throttling, warmup pacing, and credit budgets that protect sender reputation and support steadier reply rates.",
+        "source": "Instantly Blog",
+        "category": "cold_email",
+        "score": 3.0
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
