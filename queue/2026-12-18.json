@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-18T11:51:52.222509+00:00",
+  "drafts": [
+    {
+      "usable": true,
+      "angle": "AI-generated outreach tooling feels fast until it costs you the accounts you sell from \u2014 the real risk isn't the code, it's what gets flagged before you notice.",
+      "variants": {
+        "linkedin": {
+          "content": "Vibe coding your own outreach stack is tempting. An AI tool writes the script, it runs over a weekend, and you feel like you've shipped something real.\n\nThen the account restrictions start. The LinkedIn profiles your team actually sells from go into review, and the pipeline you were building quietly disappears.\n\nThe Expandi Blog put a name to this pattern and ran through seven ways it tends to go wrong \u2014 worth reading if anyone on your team has floated the idea of 'just building something quick': https://expandi.io/blog/vibe-coding-risks-sales-outreach/\n\nThe part that often gets skipped in these conversations: platform risk doesn't care how clean the code is. It cares about behaviour patterns. A well-written bot that sends 200 connection requests a day still looks like a bot. The DIY framing makes teams focus on 'does it work?' when the more important question is 'what does it look like from the outside?'\n\nWhat's your read \u2014 has the 'build it in a weekend' instinct ever cost a team more than it saved?\n\nIf you're thinking through how to run outbound without putting your sending accounts at risk, feel free to reach out at https://salesmake.agency/contact.\n\n#SalesOps #OutboundSales #GTM"
+        },
+        "twitter": {
+          "content": "AI writes the LinkedIn bot Friday. Accounts get flagged Monday.\n\nExpandi Blog names the pattern well \u2014 the risk isn't the code quality, it's the behaviour fingerprint. Platforms don't read your intentions.\n\nIf you're rethinking DIY outreach tooling \u2192 salesmake.agency\n\n#OutboundSales #GTM"
+        },
+        "bluesky": {
+          "content": "The DIY outreach tool question isn't 'does the code work?' \u2014 it's 'what does the behaviour look like to the platform?' Expandi Blog runs through 7 ways it goes wrong. Worth a read before anyone ships a weekend project.\n\nIf you're working through outbound account safety, salesmake.agency/contact is open.",
+          "website_url": "https://expandi.io/blog/vibe-coding-risks-sales-outreach/",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "Built a LinkedIn outreach tool over a weekend. Accounts flagged by Tuesday. \ud83d\udea9\n\nThe Expandi Blog breaks down why AI-coded sales tooling keeps going wrong \u2014 and it's not really about the code.\n\n\u2192 The platform watches behaviour, not intent\n\u2192 Volume patterns get flagged whether the script is clean or not\n\u2192 The accounts at risk are the ones you actually sell from\n\nFast to build. Expensive to recover from.\n\nFull piece linked at expandi.io/blog/vibe-coding-risks-sales-outreach \u2014 worth reading before your team ships something 'quick'.\n\nHappy to help if you're trying to figure out how to run outbound without burning your sending accounts \u2014 link in bio or find us at salesmake.agency.\n\n#OutboundSales #SalesDevelopment #GTMStrategy #ColdOutreach #SalesOps #LinkedInSales #B2BSales #SalesAutomation #RevenueOperations"
+        },
+        "pinterest": {
+          "content": "Avoid costly LinkedIn account restrictions by understanding the real risks of AI-coded outreach tools. The Expandi Blog identifies 7 ways DIY sales automation goes wrong \u2014 focusing on behaviour patterns that platforms flag, not just code quality. Read the full breakdown at expandi.io/blog/vibe-coding-risks-sales-outreach before your team builds another weekend project. If you're working on safer outbound systems, get in touch via the link.",
+          "title": "7 Ways DIY Sales Outreach Tools Go Wrong (Vibe Coding Risks)",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Should you vibe code your sales outreach tools? 7 ways DIY can go wrong",
+        "url": "https://expandi.io/blog/vibe-coding-risks-sales-outreach/",
+        "published": "2026-12-17T20:26:49+00:00",
+        "summary": "Say a sales team builds its own LinkedIn automation over a weekend. An AI coding tool writes it, it runs for a few days, then the restrictions start landing on the accounts the team sells from. This story is common enough now to name, and it is the clearest way into the vibe coding risks [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 3.3
+      }
+    },
+    {
+      "usable": true,
+      "angle": "Tool reviews like this one reveal a pattern worth naming: LinkedIn automation tools tend to be built for the solo experimenter, and the cracks show the moment a real sales team tries to share the workflow.",
+      "variants": {
+        "linkedin": {
+          "content": "Most LinkedIn automation tools are built for one person sitting in front of one screen. That works fine until you have two reps, a shared sequence, and nobody quite sure whose campaign is running.\n\nExpandi's review of Waalaxy over on their blog surfaces this tension clearly. Cloud-based, low friction to start, competitively priced at entry level \u2014 solid for a solo founder testing outbound for the first time. But the moment you need multiple seats, shared inboxes, or cold email layered in without a separate plan, the edges start to show.\n\nIt's a useful reminder that tooling decisions made at zero-to-one rarely survive the step to two-to-ten. The question worth asking before you commit to any automation stack: are you buying for where you are, or where you're going?\n\nFull review by Expandi Blog: https://expandi.io/blog/waalaxy-review/\n\nIf you're working through outbound tool decisions or trying to build a process that scales past one rep, feel free to reach out at https://salesmake.agency/contact.\n\n#LinkedInSales #OutboundSales"
+        },
+        "twitter": {
+          "content": "LinkedIn automation tools are mostly designed for solo use. Add a second rep and the cracks appear fast.\n\nExpandi Blog reviewed Waalaxy \u2014 worth a read if you're evaluating your stack.\n\nBuilding outbound beyond solo? salesmake.agency\n\n#OutboundSales #B2BSales"
+        },
+        "bluesky": {
+          "content": "LinkedIn automation tools tend to be designed for one person. The moment a second rep joins, coordination falls apart.\n\nExpandi Blog's Waalaxy review captures this tension well. Worth reading before you lock in a tool.\n\nExpandi Blog: https://expandi.io/blog/waalaxy-review/",
+          "website_url": "https://salesmake.agency/contact",
+          "website_title": "SalesMake"
+        },
+        "instagram": {
+          "content": "That LinkedIn automation tool that feels so smooth for one person? \u2193\n\nIt usually falls apart the moment a second rep touches it.\n\n\u2192 Cloud-based, low friction, entry-level pricing \u2014 great for solo testing\n\u2192 Shared workflows, multiple seats, layered cold email? Harder fit\n\u2192 Tool decisions made at zero-to-one rarely survive the jump to two-to-ten\n\nExpandi Blog just published a thorough Waalaxy review (link: expandi.io/blog/waalaxy-review) that makes this dynamic pretty plain.\n\nIf you're figuring out what your outbound stack should actually look like, the link in bio goes to salesmake.agency \u2014 happy to help if the timing is right.\n\n#OutboundSales #LinkedInAutomation #B2BSales #SalesDevelopment #ColdOutreach #GTM #SalesStack #LeadGeneration"
+        },
+        "pinterest": {
+          "content": "Evaluate your LinkedIn automation tool before it breaks at scale. Expandi Blog's Waalaxy review breaks down where solo-first tools show their limits \u2014 cloud setup, pricing tiers, cold email add-ons, and multi-rep friction. Read it before you commit to a stack: https://expandi.io/blog/waalaxy-review/. If you're sorting out outbound tooling or cold outreach strategy, get in touch at salesmake.agency/contact.",
+          "title": "LinkedIn Automation Tools: What Solo-First Means for Sales Teams",
+          "link": "https://salesmake.agency/contact"
+        }
+      },
+      "_source_item": {
+        "title": "Waalaxy Review 2027: Features, Real Pricing, Safety, and Top Alternatives",
+        "url": "https://expandi.io/blog/waalaxy-review/",
+        "published": "2026-12-17T19:54:38+00:00",
+        "summary": "My Waalaxy review in one line: it&#8217;s one of the easiest ways for a solo founder to start LinkedIn automation, and a harder fit once several reps share the work. Waalaxy has run in the cloud since July 2026, so campaigns need no Chrome extension. Plans start at $19 a month, but cold email needs [&#8230;]",
+        "source": "Expandi Blog",
+        "category": "linkedin",
+        "score": 3.3
+      }
+    }
+  ],
+  "profiles": {
+    "linkedin": 1550,
+    "facebook": 1601,
+    "twitter": 1540,
+    "bluesky": 1604,
+    "instagram": 1605,
+    "pinterest": 1606
+  }
+}
